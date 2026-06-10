@@ -1,0 +1,9 @@
+pair_a: "EURGBP=X"
+pair_b: null
+entry_z: 2.0
+exit_z: 0.5
+stop_z: 3.5
+hedge_method: ols       # ols | kalman
+zscore_window: 60       # null = full-sample static
+position_size_method: vol_target
+target_vol: 0.01        # 1% daily vol target per trade

@@ -1,0 +1,14 @@
+data:
+  default_start: "2018-01-01"
+  default_end:   "2024-12-31"
+  default_interval: "1d"
+  forex_pairs:
+    - "EURGBP=X"
+    - "AUDNZD=X"
+    - "EURCHF=X"
+    - "EURSEK=X"
+    - "EURNOK=X"
+  commodity_anchors:
+    AUD: "HG=F"   # Copper futures
+    CAD: "CL=F"   # WTI Crude
+    NZD: null     # No clean futures proxy

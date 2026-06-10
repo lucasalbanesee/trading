@@ -1,0 +1,9 @@
+pandas
+numpy
+statsmodels
+scipy
+yfinance
+matplotlib
+pytest
+pyyaml
+python-dotenv
